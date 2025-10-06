@@ -1,0 +1,7 @@
+{
+  "name": "SYNAPSE",
+  "description": "SYNAPSE is a modern and visually appealing medical dashboard interface built with React and Tailwind CSS. It features sections for weekly reports, patient applications, appointments, and a patient statistics chart.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
